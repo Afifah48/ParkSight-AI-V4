@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-dim: #10141a;
+  --color-on-tertiary: #29313a;
+  --color-tertiary-container: #9ba4ae;
+  --color-on-surface-variant: #c0c7d4;
+  --color-outline: #8b919d;
+  --color-on-tertiary-container: #313a43;
+  --color-on-secondary-fixed-variant: #761091;
+  --color-tertiary: #bec7d2;
+  --color-background: #10141a;
+  --color-primary: #a2c9ff;
+  --color-secondary-container: #761091;
+  --color-surface-container-high: #262a31;
+  --color-secondary: #f3aeff;
+  --color-secondary-fixed: #fcd6ff;
+  --color-on-surface: #dfe2eb;
+  --color-on-secondary-container: #ec94ff;
+  --color-on-background: #dfe2eb;
+  --color-on-tertiary-fixed-variant: #3f4850;
+  --color-on-error-container: #ffdad6;
+  --color-on-primary-fixed: #001c38;
+  --color-surface-container-highest: #31353c;
+  --color-surface-tint: #a2c9ff;
+  --color-inverse-surface: #dfe2eb;
+  --color-on-secondary-fixed: #340042;
+  --color-on-error: #690005;
+  --color-surface: #10141a;
+  --color-on-primary-container: #003a6b;
+  --color-tertiary-fixed: #dae3ee;
+  --color-surface-variant: #31353c;
+  --color-on-tertiary-fixed: #141c24;
+  --color-on-secondary: #55006b;
+  --color-surface-container-low: #181c22;
+  --color-inverse-primary: #0060aa;
+  --color-inverse-on-surface: #2d3137;
+  --color-surface-container-lowest: #0a0e14;
+  --color-surface-bright: #353940;
+  --color-error-container: #93000a;
+  --color-surface-container: #1c2026;
+  --color-on-primary-fixed-variant: #004882;
+  --color-tertiary-fixed-dim: #bec7d2;
+  --color-primary-fixed-dim: #a2c9ff;
+  --color-on-primary: #00315c;
+  --color-error: #ffb4ab;
+  --color-secondary-fixed-dim: #f3aeff;
+  --color-primary-fixed: #d3e4ff;
+  --color-primary-container: #58a6ff;
+  --color-outline-variant: #414752;
+
+  --spacing-standard-padding: 12px;
+  --spacing-sidebar-width: 260px;
+  --spacing-container-margin: 24px;
+  --spacing-gutter-md: 16px;
+  --spacing-unit: 4px;
+  --spacing-compact-padding: 8px;
+
+  --font-body-md: 'Inter', sans-serif;
+  --font-headline-md: 'Inter', sans-serif;
+  --font-label-sm: 'Inter', sans-serif;
+  --font-mono-data: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    background-color: #0d1117;
+    color: #dfe2eb;
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  .ghost-border {
+    border: 1px solid #30363d;
+  }
+  .glass-panel {
+    background: rgba(22, 27, 34, 0.7);
+    backdrop-filter: blur(8px);
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: #10141a; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #31353c; border-radius: 3px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #414752; }
