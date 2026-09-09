@@ -1,35 +1,79 @@
-# AI Parking Intelligence & Enforcement Planning System
+# ParkSight AI
 
-Hackathon prototype for PS1: Poor Visibility on Parking-Induced Congestion.
+### Geospatial Parking Enforcement Intelligence Platform
 
-The system converts parking violation history into hotspot intelligence, emerging hotspot alerts, congestion-impact proxies, repeat offender intelligence, enforcement priorities, patrol planning, and intervention simulation.
+ParkSight AI is an AI-powered analytics platform that analyzes historical parking
+violation data to identify enforcement hotspots, detect emerging risk zones,
+identify repeat offenders, and prioritize enforcement activity.
 
-## Current Status
+The platform transforms historical violation records into actionable spatial
+and operational intelligence for more targeted parking enforcement.
 
-Phase 1 is implemented as a local batch pipeline:
+---
 
-- data loading
-- data cleaning
-- feature engineering
-- named hotspot aggregation
-- DBSCAN discovery for `No Junction` records
+## 🚀 Key Capabilities
 
-## Run Phase 1
+- **Hotspot Detection** — Identify and rank high-concentration parking violation
+  zones using geospatial clustering.
+- **Emerging Hotspots** — Detect locations showing increasing violation activity
+  over time.
+- **Repeat Offender Analysis** — Identify vehicles with recurring violations.
+- **Risk Prioritization** — Rank locations based on violation severity,
+  frequency, and spatial concentration.
+- **Interactive Risk Map** — Explore violation hotspots, clusters, and risk
+  levels geographically.
+- **Command Center** — Monitor enforcement KPIs and prioritize high-risk zones.
+- **Enforcement Intelligence** — Convert historical violation patterns into
+  prioritized intervention areas.
 
-```powershell
-python run_phase1.py
-```
+---
 
-Optional custom CSV path:
+## 📊 Project Scale
 
-```powershell
-python run_phase1.py --input "C:\path\to\violations.csv"
-```
+| Metric | Result |
+|---|---:|
+| Parking violation records | **298K+** |
+| Identified hotspots | **701** |
+| Dashboard screens | **8** |
+| Operational KPIs | **9** |
+| Geospatial clustering | **DBSCAN** |
 
-Outputs are written to:
+---
+
+## 🏗️ System Architecture
 
 ```text
-data/processed/
-reports/
-```
-
+                    Historical Violation Data
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │ Data Processing   │
+                    │ & Feature Engine  │
+                    └─────────┬─────────┘
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │ Geospatial        │
+                    │ Analytics         │
+                    │                   │
+                    │ DBSCAN            │
+                    │ Spatial Aggregation│
+                    │ Hotspot Analysis  │
+                    └─────────┬─────────┘
+                              │
+                ┌─────────────┼─────────────┐
+                ▼             ▼             ▼
+           Hotspots      Risk Analysis   Offenders
+                │             │             │
+                └─────────────┼─────────────┘
+                              ▼
+                    ┌───────────────────┐
+                    │ FastAPI Backend   │
+                    │ REST APIs         │
+                    └─────────┬─────────┘
+                              │
+                              ▼
+                    ┌───────────────────┐
+                    │ React / TypeScript│
+                    │ Dashboard         │
+                    └───────────────────┘
